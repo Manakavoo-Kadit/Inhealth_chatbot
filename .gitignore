@@ -149,4 +149,5 @@ cython_debug/
 schema_validator.py
 
 models/
-.env
+config.bat
+node_modules
